@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff1f5">
+<title>Happy Birthday, Shamita! ♡</title>
+<style>
+:root{--pink:#f7cbd7;--rose:#d96c8d;--cream:#fffaf3;--ink:#513b46;--lilac:#e8dcf5;--paper:#fffdf9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Georgia,'Times New Roman',serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer}.topline{position:fixed;top:0;left:0;height:4px;background:var(--rose);width:0;z-index:10}
+.hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;padding:80px 22px 55px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 15% 20%,#f8dbe5 0,transparent 36%),radial-gradient(ellipse at 90% 80%,#e8dcf5 0,transparent 38%),#fff8f2}
+.eyebrow,.tiny{font:11px/1.5 Arial,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:#a45d76}.hero h1{font-size:clamp(3.3rem,13vw,7.5rem);line-height:.91;letter-spacing:-.065em;margin:20px 0;color:#9f4967;font-weight:normal}.hero h1 em{font-weight:normal;color:#d87996}.hero p{max-width:360px;margin:25px auto;color:#806774;font:14px/1.8 Arial,sans-serif}.pill{border:0;border-radius:50px;background:#a95170;color:white;padding:14px 23px;box-shadow:0 8px 24px #c7779033;transition:.2s}.pill:hover{transform:translateY(-2px)}.scribble{position:absolute;font-size:clamp(2rem,7vw,4rem);opacity:.6;animation:float 5s ease-in-out infinite}.s1{top:14%;left:9%}.s2{right:8%;top:24%;animation-delay:-2s}.s3{bottom:12%;left:14%;animation-delay:-1s}.s4{right:12%;bottom:10%;animation-delay:-3s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-15px) rotate(8deg)}}
+section{padding:76px 20px;max-width:1050px;margin:auto}.section-head{text-align:center;margin-bottom:35px}.section-head .tiny{color:#b36c85}.section-head h2{font-size:clamp(2.1rem,7vw,3.6rem);font-weight:normal;margin:10px 0 12px;letter-spacing:-.04em}.section-head p{font:13px/1.8 Arial,sans-serif;color:#8b737d;margin:0 auto;max-width:450px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.polaroid{background:#fff;padding:9px 9px 18px;box-shadow:0 8px 24px #75485a16;transform:rotate(var(--tilt));transition:transform .25s;cursor:pointer}.polaroid:hover{transform:rotate(0) translateY(-5px)}.polaroid img{width:100%;height:230px;object-fit:cover;display:block;background:#f3e4e9}.polaroid:nth-child(2n) img{object-position:center}.polaroid figcaption{text-align:center;padding:13px 2px 0;font-size:15px;color:#946277}.polaroid:nth-child(2),.polaroid:nth-child(5){margin-top:30px}.polaroid:nth-child(3) img{object-position:center 35%}
+.note{background:#f8e6ec;border-radius:5px;padding:28px 24px;text-align:center;max-width:700px;margin:0 auto;position:relative}.note:before{content:'✿';position:absolute;top:-18px;left:calc(50% - 12px);font-size:26px;color:#d87996}.note h3{font-size:1.8rem;font-weight:normal;margin:3px 0 13px}.note p{font:14px/1.9 Arial,sans-serif;color:#795b68;margin:0}
+.reasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.reason{padding:20px 16px;background:white;border:1px dashed #e8b7c8;border-radius:8px;text-align:center;min-height:100px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px}.reason span{font-size:22px}.reason p{margin:0;font-size:15px;line-height:1.5}
+.cake-area{text-align:center;background:linear-gradient(145deg,#fff2f6,#f3eafa);border-radius:18px;padding:34px 18px}.cake{font-size:100px;filter:drop-shadow(0 9px 4px #a65e6e1c);animation:float 3s ease-in-out infinite;display:block}.cake-area h3{font-size:2rem;font-weight:normal;margin:10px 0}.cake-area p{font:13px/1.8 Arial,sans-serif;color:#866b79}.wish{margin-top:12px}.hidden-reveal{display:none;margin:25px auto 0;max-width:550px;background:white;padding:22px;border-radius:12px;animation:appear .7s ease}.hidden-reveal.show{display:block}.hidden-reveal h3{font-size:2rem;color:#a95170;font-weight:normal;margin:0 0 10px}.hidden-reveal p{font:14px/1.8 Arial,sans-serif;color:#795b68}
+@keyframes appear{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.musicbar{display:flex;gap:12px;align-items:center;justify-content:center;flex-wrap:wrap;margin-top:24px}.musicbar button{background:#fff;border:1px solid #e9bfce;color:#99526d;padding:10px 15px;border-radius:30px}.footer{text-align:center;padding:42px 20px 65px;color:#a06a80;font-size:14px}.footer .heart{font-size:24px;display:block;margin-bottom:10px}
+.floating{position:fixed;bottom:-30px;z-index:8;pointer-events:none;animation:rise 5s linear forwards;font-size:20px}@keyframes rise{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.lightbox{position:fixed;inset:0;background:#25161fe8;z-index:20;display:none;align-items:center;justify-content:center;padding:20px}.lightbox.open{display:flex}.lightbox img{max-width:95vw;max-height:85svh;object-fit:contain;border:8px solid white}.lightbox button{position:absolute;top:20px;right:20px;border:0;background:white;color:#6e3d52;border-radius:50%;width:42px;height:42px;font-size:22px}
+@media(min-width:700px){.gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}.polaroid img{height:300px}.reasons{grid-template-columns:repeat(3,minmax(0,1fr))}.polaroid:nth-child(3n){margin-top:24px}}
+@media(max-width:380px){.polaroid img{height:175px}.polaroid{padding:7px 7px 14px}.polaroid figcaption{font-size:13px}.reasons{gap:8px}.reason{padding:15px 9px}}
+</style>
+</head>
+<body>
+<div class="topline" id="topline"></div>
+<header class="hero" id="home">
+<div class="scribble s1">♡</div><div class="scribble s2">✿</div><div class="scribble s3">୨୧</div><div class="scribble s4">✧</div>
+<div><div class="eyebrow">a little birthday scrapbook</div><h1>Happy<br><em>Birthday,</em><br>Shamita ♡</h1>
+<p>A tiny corner of the internet, made to celebrate the lovely human you are.</p>
+<button class="pill" onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">Open your scrapbook ↓</button>
+<p id="countdown" aria-live="polite"></p>
+</div></header>
+<section id="memories"><div class="section-head"><div class="tiny">little moments, big feelings</div><h2>Memory lane 📸</h2><p>Six little snapshots, each with its own kind of magic. Tap any photo to see it bigger.</p></div>
+<div class="gallery">
+<figure class="polaroid" style="--tilt:-2deg" onclick="openPhoto(1)"><img src="assets/photo1.jpg" alt="Shamita and a friend smiling together" loading="lazy"><figcaption>the silly ones ♡</figcaption></figure>
+<figure class="polaroid" style="--tilt:2deg" onclick="openPhoto(2)"><img src="assets/photo2.jpg" alt="A close-up memory" loading="lazy"><figcaption>those eyes ✨</figcaption></figure>
+<figure class="polaroid" style="--tilt:-1deg" onclick="openPhoto(3)"><img src="assets/photo3.jpg" alt="Shamita's portrait" loading="lazy"><figcaption>main character energy</figcaption></figure>
+<figure class="polaroid" style="--tilt:2deg" onclick="openPhoto(4)"><img src="assets/photo4.jpg" alt="A dressed-up photo together" loading="lazy"><figcaption>a little movie moment 🎞</figcaption></figure>
+<figure class="polaroid" style="--tilt:-2deg" onclick="openPhoto(5)"><img src="assets/photo5.jpg" alt="Shamita's mirror selfie" loading="lazy"><figcaption>pretty in every frame</figcaption></figure>
+<figure class="polaroid" style="--tilt:1deg" onclick="openPhoto(6)"><img src="assets/photo6.jpg" alt="A playful selfie" loading="lazy"><figcaption>certified cutie behaviour</figcaption></figure>
+</div></section>
+<section><div class="note"><h3>Today is all about you 🌷</h3><p>May this next trip around the sun bring you soft mornings, unexpected adventures, people who show up for you, and a hundred tiny reasons to smile. You deserve the lovely things.</p></div></section>
+<section id="reasons"><div class="section-head"><div class="tiny">a small reminder</div><h2>Things that make you, you ♡</h2><p>Some things deserve to be said out loud.</p></div>
+<div class="reasons">
+<div class="reason"><span>🌼</span><p>Your smile can change the whole mood.</p></div>
+<div class="reason"><span>🪄</span><p>You make ordinary moments feel memorable.</p></div>
+<div class="reason"><span>🫶</span><p>You deserve the same kindness you give others.</p></div>
+<div class="reason"><span>🌙</span><p>Your own pace is still the right pace.</p></div>
+<div class="reason"><span>🎀</span><p>You are allowed to take up space and shine.</p></div>
+<div class="reason"><span>✨</span><p>The world is better with your particular kind of magic.</p></div>
+</div></section>
+<section id="wish"><div class="section-head"><div class="tiny">make a wish</div><h2>One birthday candle 🎂</h2><p>Take a breath, make your wish, and tap the button when you're ready.</p></div>
+<div class="cake-area"><span class="cake">🎂</span><h3>Wish big, Shamita!</h3><p>Some wishes are too special to say out loud.</p><button class="pill wish" id="wishBtn">I made a wish ✨</button><div class="hidden-reveal" id="reveal"><h3>Surprise! 💗</h3><p>Happy birthday, Shamita! May your year be full of good people, happy accidents, beautiful memories, and moments that make you think, “I want to remember this forever.” Keep being wonderfully you. ♡</p><button class="pill" onclick="celebrate()">More confetti! 🎉</button></div></div>
+<div class="musicbar"><button id="musicBtn">♫ Play a little birthday tune</button><span class="tiny" id="musicStatus">original tiny melody · tap to play</span></div>
+</section>
+<footer class="footer"><span class="heart">♡</span>made with lots of love, just for Shamita<br><span class="tiny">DECEMBER 25 · YOUR DAY, YOUR MAGIC</span></footer>
+<div class="lightbox" id="lightbox" onclick="closePhoto()"><button aria-label="Close photo" onclick="event.stopPropagation();closePhoto()">×</button><img id="bigPhoto" alt="Expanded memory" onclick="event.stopPropagation()"></div>
+<script>
+const $=s=>document.querySelector(s);
+window.addEventListener('scroll',()=>{let d=document.documentElement;$('#topline').style.width=(d.scrollTop/(d.scrollHeight-d.clientHeight)*100)+'%'});
+const target=new Date('2026-12-25T00:00:00+05:30');
+function countdown(){let ms=target-new Date(),el=$('#countdown');if(ms<=0){el.textContent="It's your day! Happy birthday, Shamita ♡";return}let days=Math.floor(ms/86400000),hours=Math.floor(ms%86400000/3600000);el.textContent=days+' days and '+hours+' hours until your birthday ♡'}
+countdown();setInterval(countdown,60000);
+function openPhoto(n){$('#bigPhoto').src='assets/photo'+n+'.jpg';$('#lightbox').classList.add('open')}function closePhoto(){$('#lightbox').classList.remove('open')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhoto()});
+function floatHeart(){const e=document.createElement('span');e.className='floating';e.textContent=['♡','♥','✧','✿','💗'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(4+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),7500)}
+setInterval(floatHeart,1500);
+function celebrate(){for(let i=0;i<42;i++)setTimeout(()=>{const e=document.createElement('span');e.className='floating';e.textContent=['🎉','💗','✨','🌸','♡'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(15+Math.random()*20)+'px';e.style.animationDuration=(3+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),6500)},i*35)}
+$('#wishBtn').addEventListener('click',()=>{$('#reveal').classList.add('show');$('#wishBtn').textContent='Wish sent to the universe ♡';$('#wishBtn').disabled=true;celebrate()});
+let audioCtx=null,playing=false,loopTimer=null,step=0;
+const notes=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,659.25,783.99,1046.5,880,783.99,659.25,587.33];
+function note(freq,time){if(!audioCtx)return;let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.0001,time);g.gain.exponentialRampToValueAtTime(.07,time+.03);g.gain.exponentialRampToValueAtTime(.0001,time+.38);o.connect(g);g.connect(audioCtx.destination);o.start(time);o.stop(time+.4)}
+function playStep(){if(!playing)return;note(notes[step%notes.length],audioCtx.currentTime);if(step%4===0)note(notes[step%notes.length]/2,audioCtx.currentTime);step++;loopTimer=setTimeout(playStep,420)}
+$('#musicBtn').addEventListener('click',async()=>{if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')await audioCtx.resume();playing=!playing;if(playing){$('#musicBtn').textContent='♫ Pause birthday tune';$('#musicStatus').textContent='a tiny original melody, just for this page';playStep()}else{clearTimeout(loopTimer);$('#musicBtn').textContent='♫ Play a little birthday tune';$('#musicStatus').textContent='paused'}});
+</script>
+</body></html>
