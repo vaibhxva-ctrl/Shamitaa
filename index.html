@@ -65,7 +65,7 @@ window.addEventListener('scroll',()=>{let d=document.documentElement;$('#topline
 const target=new Date('2026-12-25T00:00:00+05:30');
 function countdown(){let ms=target-new Date(),el=$('#countdown');if(ms<=0){el.textContent="It's your day! Happy birthday, Shamita ♡";return}let days=Math.floor(ms/86400000),hours=Math.floor(ms%86400000/3600000);el.textContent=days+' days and '+hours+' hours until your birthday ♡'}
 countdown();setInterval(countdown,60000);
-function openPhoto(n){$('#bigPhoto').src='assets/photo'+n+'.jpg';$('#lightbox').classList.add('open')}function closePhoto(){$('#lightbox').classList.remove('open')}
+function openPhoto(n){$('#bigPhoto').src='Assets/photo'+n+'.jpg';$('#lightbox').classList.add('open')}function closePhoto(){$('#lightbox').classList.remove('open')}
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closePhoto()});
 function floatHeart(){const e=document.createElement('span');e.className='floating';e.textContent=['♡','♥','✧','✿','💗'][Math.floor(Math.random()*5)];e.style.left=Math.random()*100+'vw';e.style.animationDuration=(4+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),7500)}
 setInterval(floatHeart,1500);
